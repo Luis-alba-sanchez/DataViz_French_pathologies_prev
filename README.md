@@ -1,13 +1,13 @@
 # DataViz_S7_French_pathologies_prev
 
-This projet is made by Luis ALBA SANCHEZ, a bio-informatic student at EFREI Paris. The director of my major is Mano Mathiew.
+This project was made by Luis ALBA SANCHEZ, a bioinformatics student at EFREI Paris. The director of my major is Mano Mathiew.
 
-The objectif of this project is to make an analysis from any dataset provided by the governement from this plateforme : www.data.gouv.fr.
+The objective of this project is to analyze a dataset provided by the French government on this platform: www.data.gouv.fr.
 - Dataset -> https://data.ameli.fr/explore/dataset/effectifs/download?format=csv&timezone=Europe/Berlin&use_labels_for_header=false
 - From -> https://www.data.gouv.fr/fr/datasets/effectif-de-patients-par-pathologie-sexe-classe-dage-et-territoire-departement-region/
 
-This dataset provides a lot of information about french pathologies, sexe, age et territory on time. I was simply curious to study these variations, see which insight i could find and publy my work on github to let anyone us my work.
+This dataset provides a lot of information about French pathologies by sex, age and territory over time. I was simply curious to study these variations, see which insights I could find, and publish my work on GitHub so that anyone can use it.
 ###
-This project is a two part project:
-- I am first doing on jupiter for convignent reason the Data cleaning and processing, The data exploration analysis (EDA) and some data visualisation.
-- And I will finaly use streamlit on python to make a web interface that shows all this work.
+This is a two-part project:
+- First, for convenience, I am doing the data cleaning and processing, the exploratory data analysis (EDA) and some data visualization in Jupyter.
+- Then, I will use Streamlit in Python to build a web interface that shows all this work.
